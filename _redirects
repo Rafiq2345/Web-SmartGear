@@ -119,3 +119,12 @@ https://www.smartgearpick.com/* https://smartgearpick.com/:splat 301!
 /best-tablets  /guides/best-tablets-for-students  301
 
 
+
+# --- Rebuild Dec 2026: consolidated duplicate guides (301) ---
+/guides/best-smartphones-under-400  /guides/best-budget-smartphones-under-300  301
+/guides/best-budget-smartphones-under-200  /guides/best-budget-smartphones-under-300  301
+/guides/best-smartwatches-under-200  /guides/best-smartwatches  301
+/guides/smart-home-automation-essentials  /guides/best-smart-home-devices  301
+/guides/best-gaming-accessories-under-100  /guides/best-gaming-headsets-under-100  301
+/comparisons/apple-watch-vs-samsung-vs-garmin  /comparisons/apple-watch-vs-pixel-watch-vs-galaxy-watch  301
+/authors  /authors/choudhry-rafiq  301
